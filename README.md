@@ -1,7 +1,7 @@
 <h1 align="center">👋 ¡Hola!</h1>
 
 <h3 align="center">
-Soy <strong>Josué</strong> 👨🏻‍💻
+Soy <strong>Daniel Josue Vargas</strong> 👨🏻‍💻
 </h3>
 
 <p align="center">
@@ -17,7 +17,7 @@ Apasionado por la tecnología, las redes y el soporte técnico. Me especializo e
 # 👨🏻‍💻 Sobre mí
 
 ```yaml
-Nombre: Josué
+Nombre: Daniel Josue Vargas
 País: Argentina
 
 Formación:
@@ -28,7 +28,6 @@ Especialización:
   - Mesa de Ayuda N1 / N2
   - Administración de Servidores
   - Redes Informáticas
-  - Ciberseguridad
 
 Experiencia:
   - Atención y asistencia a usuarios
@@ -53,6 +52,4 @@ Sistemas Operativos:
 
 Actualmente aprendiendo:
   - Hardening de servidores
-  - Seguridad en Redes
-  - Ethical Hacking
   - Automatización con PowerShell
