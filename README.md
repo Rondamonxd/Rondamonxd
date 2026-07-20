@@ -5,8 +5,8 @@ Soy <strong>Josué</strong> 👨🏻‍💻
 </h3>
 
 <p align="center">
-<strong>Técnico en Ciberseguridad (Próximo a recibirme) • Soporte IT • Help Desk • Administración de Servidores</strong>
-</p>
+<strong>Técnico en Redes Informaticas (Próximo a recibirme) • Soporte IT • Help Desk • Administración de Servidores</strong>
+</p> 
 
 <p align="center">
 Apasionado por la tecnología, la ciberseguridad y el soporte técnico. Me especializo en brindar soluciones a usuarios, administración de sistemas y resolución de incidencias, buscando siempre ofrecer un servicio eficiente y de calidad.
